@@ -1,4 +1,4 @@
-# NOTICE
+# NOTICE no
 
 This project is noo longer actively maintained, it should still work for the foreseeable future
 
