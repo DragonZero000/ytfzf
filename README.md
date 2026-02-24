@@ -6,7 +6,7 @@ This project is nos longer actively maintained, it should still work for the for
 
 <p align="center">some
     <a> <img src=.assets/logo.png></a>
-    <br />
+    <br />куапф
     <br />
 	<a href="https://github.com/pystardust/ytfzf/stargazers"><img src="https://img.shields.io/github/stars/pystardust/ytfzf?color=orange&logo=github&style=flat-square"></a>
 	<a href="https://github.com/pystardust/ytfzf/graphs/contributors"><img src="https://img.shields.io/github/contributors/pystardust/ytfzf?style=flat-square"></a>
