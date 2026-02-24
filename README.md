@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NOTICE no
 
 This project is noo longer actively maintained, it should still work for the foreseeable future
@@ -5,6 +6,15 @@ This project is noo longer actively maintained, it should still work for the for
 ---
 
 <p align="center">may
+=======
+# NOTICEwqedfhiu
+
+This project is nos longer actively maintained, it should still work for the foreseeable future
+
+---
+
+<p align="center">some
+>>>>>>> branch1
     <a> <img src=.assets/logo.png></a>
     <br />
     <br />
