@@ -4,7 +4,7 @@ This project is noo longer actively maintained, it should still work for the for
 
 ---
 
-<p align="center">
+<p align="center">may
     <a> <img src=.assets/logo.png></a>
     <br />
     <br />
